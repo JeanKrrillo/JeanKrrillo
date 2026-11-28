@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-label="jean.krrillo. Ayuda con cuentas, compu, fotos y páginas web">
-<rect width="900" height="220" fill="#0f0f0e"/>
-<text x="48" y="112" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="64" fill="#ecebe5">jean.krrillo</text>
-<text x="50" y="158" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#ecebe5" fill-opacity=".75">Ayuda con cuentas, compu, fotos y páginas web</text>
-<rect x="50" y="178" width="120" height="4" fill="#b07a1e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-label="jean.krrillo. Ayuda con cuentas, compu, fotos y páginas web">
+<rect width="900" height="190" rx="14" fill="#0f0f0e"/>
+<text x="450" y="84" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="62" fill="#ecebe5">jean.krrillo</text>
+<text x="450" y="128" text-anchor="middle" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#ecebe5" fill-opacity=".78">Ayuda con cuentas, compu, fotos y páginas web</text>
+<text x="450" y="162" text-anchor="middle" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2.4" fill="#b07a1e">LO REVISO · LO ARREGLO · TE EXPLICO</text>
 </svg>
