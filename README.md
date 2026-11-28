@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo-dibuja-papel.webp">
-    <img src="logo-dibuja-tinta.webp" alt="Logo de jean.krrillo" width="200">
+    <source media="(prefers-color-scheme: dark)" srcset="logo-bucle-papel.webp">
+    <img src="logo-bucle-tinta.webp" alt="Logo de jean.krrillo" width="180">
   </picture>
 </p>
 
@@ -18,28 +18,36 @@
   <a href="https://jeankrrillo.github.io/servicios/autodiagnostico.html"><picture><source media="(prefers-color-scheme: dark)" srcset="auto-oscuro.svg"><img src="auto-claro.svg" alt="Autodiagnóstico" height="52"></picture></a>
 </p>
 
-## Los 11 servicios
+<picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/h-servicios-oscuro.svg"><img src="tarjetas/h-servicios-claro.svg" alt="Lo que hago" width="100%"></picture>
 
-<table>
-<tr><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/2fa-papel.svg"><img src="iconos/2fa-tinta.svg" alt="" width="96" height="96"></picture><br>Cuentas seguras</a><br><sub>2FA en lugar de SMS</sub></td><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/nospam-papel.svg"><img src="iconos/nospam-tinta.svg" alt="" width="96" height="96"></picture><br>Correo sin spam</a><br><sub>iCloud · Gmail · Outlook</sub></td><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/controlparental-papel.svg"><img src="iconos/controlparental-tinta.svg" alt="" width="96" height="96"></picture><br>Control parental</a><br><sub>Filtros por edad</sub></td><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/mantenimiento-papel.svg"><img src="iconos/mantenimiento-tinta.svg" alt="" width="96" height="96"></picture><br>Limpieza de compu</a><br><sub>Caché y archivos</sub></td></tr>
-<tr><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/optimizacion-papel.svg"><img src="iconos/optimizacion-tinta.svg" alt="" width="96" height="96"></picture><br>Equipos más rápidos</a><br><sub>Arranque y espacio</sub></td><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/digitalizacion-papel.svg"><img src="iconos/digitalizacion-tinta.svg" alt="" width="96" height="96"></picture><br>Fotos a digital</a><br><sub>Escaneo y reparo</sub></td><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/pythondebug-papel.svg"><img src="iconos/pythondebug-tinta.svg" alt="" width="96" height="96"></picture><br>Corrección de código</a><br><sub>Python · C++ · SQL</sub></td><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/edicion-papel.svg"><img src="iconos/edicion-tinta.svg" alt="" width="96" height="96"></picture><br>Edición de video</a><br><sub>Cortes y subtítulos</sub></td></tr>
-<tr><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/webapp-papel.svg"><img src="iconos/webapp-tinta.svg" alt="" width="96" height="96"></picture><br>Páginas web</a><br><sub>Tu página en código</sub></td><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/app-papel.svg"><img src="iconos/app-tinta.svg" alt="" width="96" height="96"></picture><br>Apps móviles</a><br><sub>Instalada en tu Android</sub></td><td align="center" width="25%"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/IOTNFCRFID-papel.svg"><img src="iconos/IOTNFCRFID-tinta.svg" alt="" width="96" height="96"></picture><br>Casa inteligente</a><br><sub>Focos · NFC · RFID</sub></td><td></td></tr>
-</table>
+<p align="center"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/2fa-oscuro.svg"><img src="tarjetas/2fa-claro.svg" alt="Cuentas seguras" width="270"></picture></a>&nbsp;<a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/nospam-oscuro.svg"><img src="tarjetas/nospam-claro.svg" alt="Correo sin spam" width="270"></picture></a>&nbsp;<a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/controlparental-oscuro.svg"><img src="tarjetas/controlparental-claro.svg" alt="Control parental" width="270"></picture></a></p>
+<p align="center"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/mantenimiento-oscuro.svg"><img src="tarjetas/mantenimiento-claro.svg" alt="Limpieza de compu" width="270"></picture></a>&nbsp;<a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/optimizacion-oscuro.svg"><img src="tarjetas/optimizacion-claro.svg" alt="Equipos más rápidos" width="270"></picture></a>&nbsp;<a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/digitalizacion-oscuro.svg"><img src="tarjetas/digitalizacion-claro.svg" alt="Fotos a digital" width="270"></picture></a></p>
+<p align="center"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/pythondebug-oscuro.svg"><img src="tarjetas/pythondebug-claro.svg" alt="Corrección de código" width="270"></picture></a>&nbsp;<a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/edicion-oscuro.svg"><img src="tarjetas/edicion-claro.svg" alt="Edición de video" width="270"></picture></a>&nbsp;<a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/webapp-oscuro.svg"><img src="tarjetas/webapp-claro.svg" alt="Páginas web" width="270"></picture></a></p>
+<p align="center"><a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/app-oscuro.svg"><img src="tarjetas/app-claro.svg" alt="Apps móviles" width="270"></picture></a>&nbsp;<a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/IOTNFCRFID-oscuro.svg"><img src="tarjetas/IOTNFCRFID-claro.svg" alt="Casa inteligente" width="270"></picture></a>&nbsp;<a href="https://jeankrrillo.github.io/servicios/"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/pedir-oscuro.svg"><img src="tarjetas/pedir-claro.svg" alt="Pedir ayuda" width="270"></picture></a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/h-trabajo-oscuro.svg"><img src="tarjetas/h-trabajo-claro.svg" alt="Cómo se trabaja" width="100%"></picture>
 
 <details>
-<summary>Cómo se trabaja</summary>
+<summary><b>Lo reviso</b></summary>
 
-Primero lo reviso y te digo cuánto cuesta y cuánto tarda, por escrito, antes de empezar.
+Primero veo qué pasa y te digo cuánto cuesta y cuánto tarda, por escrito, antes de empezar.
+
+</details>
+
+<details>
+<summary><b>Lo arreglo</b></summary>
 
 Después lo arreglo, y si algo no sale como se espera te aviso en el momento.
 
-Al final te explico lo que hice y te paso la guía, para que lo puedas repetir tú.
-
 </details>
 
 <details>
-<summary>Para quien prefiere hacerlo solo</summary>
+<summary><b>Te explico</b></summary>
 
-Cada servicio tiene una guía, y la guía se te pasa antes de cobrarte. Lo que se cobra son las horas de quien lo hace por ti.
+Al final te explico lo que hice y te paso la guía, para que lo puedas repetir tú. Cada guía se te pasa antes de cobrarte; lo que se cobra son las horas de quien lo hace por ti.
 
 </details>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/h-musica-oscuro.svg"><img src="tarjetas/h-musica-claro.svg" alt="Música" width="100%"></picture>
+
+<p align="center"><a href="https://jeankrrillo.github.io/JeanKrrillo/wp/the-weighted-pause.mp3"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/musica-oscuro.svg"><img src="tarjetas/musica-claro.svg" alt="The weighted pause" width="100%"></picture></a></p>
