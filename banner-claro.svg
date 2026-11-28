@@ -8,7 +8,6 @@
 .w1{animation:w1 9s infinite}.w2{animation:w2 9s infinite}.w3{animation:w3 9s infinite}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="900" height="200" rx="14" fill="#f3f2ee"/>
 <text x="450" y="84" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="62" fill="#121217">jean.krrillo</text>
 <text x="450" y="124" text-anchor="middle" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#121217" fill-opacity=".78">Ayuda con cuentas, compu, fotos y páginas web</text>
 <rect class="r" x="420" y="146" width="60" height="3" fill="#b07a1e"/>
