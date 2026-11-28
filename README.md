@@ -50,4 +50,4 @@ Al final te explico lo que hice y te paso la guía, para que lo puedas repetir t
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/h-reel-oscuro.svg"><img src="tarjetas/h-reel-claro.svg" alt="Los 11 en un vistazo" width="100%"></picture>
 
-<p align="center"><video src="https://github.com/JeanKrrillo/JeanKrrillo/raw/main/reel-servicios.mp4" poster="reel-poster.jpg" controls loop playsinline width="480"></video></p>
+<p align="center"><a href="https://jeankrrillo.github.io/servicios/"><img src="reel-bucle.webp" alt="Los 11 servicios, uno tras otro" width="480"></a></p>
