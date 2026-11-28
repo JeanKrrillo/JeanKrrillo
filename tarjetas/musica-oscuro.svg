@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 112" role="img" aria-label="Música: The weighted pause">
-<style>@keyframes e{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}.b{transform-box:fill-box;transform-origin:center;animation:e 1.15s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="829" height="111" rx="14" fill="#0f0f0e" stroke="#ecebe533"/>
-<rect class="b" style="animation-delay:-0.00s" x="26" y="40" width="5" height="32" rx="2.5" fill="#ecebe5"/><rect class="b" style="animation-delay:-0.23s" x="35" y="40" width="5" height="32" rx="2.5" fill="#ecebe5"/><rect class="b" style="animation-delay:-0.46s" x="44" y="40" width="5" height="32" rx="2.5" fill="#ecebe5"/><rect class="b" style="animation-delay:-0.69s" x="53" y="40" width="5" height="32" rx="2.5" fill="#ecebe5"/><rect class="b" style="animation-delay:-0.92s" x="62" y="40" width="5" height="32" rx="2.5" fill="#ecebe5"/>
-<text x="100" y="52" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="22" fill="#ecebe5">The weighted pause</text>
-<text x="100" y="78" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ecebe5" fill-opacity=".72">Dale clic para escucharla. Suena solo si tú quieres.</text>
-<text x="800" y="62" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="13" letter-spacing="2" fill="#ecebe5" fill-opacity=".72">ESCUCHAR ▸</text>
-</svg>

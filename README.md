@@ -47,7 +47,3 @@ Después lo arreglo, y si algo no sale como se espera te aviso en el momento.
 Al final te explico lo que hice y te paso la guía, para que lo puedas repetir tú. Cada guía se te pasa antes de cobrarte; lo que se cobra son las horas de quien lo hace por ti.
 
 </details>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/h-musica-oscuro.svg"><img src="tarjetas/h-musica-claro.svg" alt="Música" width="100%"></picture>
-
-<p align="center"><a href="https://jeankrrillo.github.io/JeanKrrillo/wp/the-weighted-pause.mp3"><picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/musica-oscuro.svg"><img src="tarjetas/musica-claro.svg" alt="The weighted pause" width="100%"></picture></a></p>
