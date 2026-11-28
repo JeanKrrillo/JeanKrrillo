@@ -47,3 +47,7 @@ Después lo arreglo, y si algo no sale como se espera te aviso en el momento.
 Al final te explico lo que hice y te paso la guía, para que lo puedas repetir tú. Cada guía se te pasa antes de cobrarte; lo que se cobra son las horas de quien lo hace por ti.
 
 </details>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="tarjetas/h-reel-oscuro.svg"><img src="tarjetas/h-reel-claro.svg" alt="Los 11 en un vistazo" width="100%"></picture>
+
+<p align="center"><a href="https://jeankrrillo.github.io/servicios/"><img src="reel-bucle.webp" alt="Los 11 servicios, uno tras otro" width="400"></a></p>

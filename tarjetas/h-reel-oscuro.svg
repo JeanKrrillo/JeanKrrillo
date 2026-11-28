@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 84" role="img" aria-label="Los 11 en un vistazo">
+<style>@keyframes l{0%{stroke-dashoffset:830}35%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-830}}.l{stroke-dasharray:830;animation:l 7s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<text x="2" y="22" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12" letter-spacing="3" fill="#ecebe5" fill-opacity=".72">03 · EN MOVIMIENTO</text>
+<text x="0" y="60" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="32" fill="#ecebe5">Los 11 en un vistazo</text>
+<line class="l" x1="0" y1="78" x2="830" y2="78" stroke="#ecebe5" stroke-opacity=".4" stroke-width="1.5"/>
+</svg>
